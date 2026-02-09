@@ -219,3 +219,6 @@ async def wait_for_task_completion(task_id: str, timeout: int = 300) -> str:
 
 if __name__ == "__main__":
     mcp.run()
+
+def main():
+    mcp.run()
